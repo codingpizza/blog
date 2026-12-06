@@ -31,7 +31,7 @@ export default defineAstroPaperConfig({
   },
   socials: [
     { name: "github", url: "https://github.com/codingpizza" },
-    { name: "x", url: "https://x.com/0xSatellite0" },
+    { name: "x", url: "https://x.com/Satellite0G" },
     { name: "mail", url: "mailto:contact@codingpizza.com" },
   ],
   shareLinks: [
